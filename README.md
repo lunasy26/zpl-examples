@@ -1,18 +1,100 @@
-# ZPL examples for Zebra printers
+![ZPL · Label Inspector](previews/cover.png)
 
-Each file defines one label. Open a preview to edit the commands or download the .zpl file. Start with 203 dpi (8 dots/mm) unless the filename says 300 dpi (12 dots/mm). Check your printer settings and test on spare stock before production.
+**English**  ·  [Русский](README.ru.md)  ·  [Español](README.es.md)  ·  [Português](README.pt-BR.md)  ·  [Deutsch](README.de.md)
 
-| Example | What to check | Preview |
-|---|---|---|
-| [bin-203.zpl](bin-203.zpl) | Same 50 × 30 mm bin label at 203 dpi. Compare the physical size and module width. | [Edit label](https://labelinspector.org/zpl-viewer/#zpl=LcoxCoAwDAXQPafwABFi2qFrqgSEEgUHW4d__2O49M0P3Qj3m0UIrWkWgl9JWTNMgpNyUvhRz1hs3RT-zFAEdSjqHlyEBwcH_LBZ-kc_) |
-| [bin-300.zpl](bin-300.zpl) | Same 50 × 30 mm bin label at 300 dpi. Compare the physical size and module width. | [Edit label](https://labelinspector.org/zpl-viewer/#dpmm=12&zpl=i4tw5IoLCDczMOCK8_ExNjPginPzN7HQMTaLczTw0zGx0DGxiHNzcfL0U3DUNTSKcwuGKjA0MohzijSOc3L2A7F1InX8dPzi3FwcoYoiorgA) |
-| [qr.zpl](qr.zpl) | Scan the QR code to read the equipment ID. | [Edit label](https://labelinspector.org/zpl-viewer/#zpl=TcoxCoAwDAXQPWeJEH6DulZqplItDhaHf_9jiJtvfhxZeN5uJqwVbsI4EhTOrTeFzozSs-59ssXBuL4AM12d2ZomaAKj_MN45AU) |
-| [wrap.zpl](wrap.zpl) | A forced line break separates the item and storage instruction. | [Edit label](https://labelinspector.org/zpl-viewer/#zpl=i4tw5IoLCDcxMOCK8_ExMjHginPzNzLRMbaIczTw0zE20DE2iHNzMjY10jHRMdPxiXNzCUgsKilWyM4sUTAyiVELLskvSlXIzFNIVEgpqlQoyElMTo1zC-aKi4jiAgA) |
-| [datamatrix.zpl](datamatrix.zpl) | Plain Data Matrix with a serial number. This example uses no GS1 fields. | [Edit label](https://labelinspector.org/zpl-viewer/#zpl=XcoxCoAwEATA_t5ywrI5NG1EUoUopDBY7P-fIbbWM5rFdN0BmFpjwFTPtHpk7bN7dgKqx-gLuIXq-JygZ6ige6In_sJ87AU) |
-| [rotate.zpl](rotate.zpl) | Compare normal and clockwise text using the same font. | [Edit label](https://labelinspector.org/zpl-viewer/#zpl=i4tw5IoLCDcxMOCK8_ExMjHginPzN7LQMTaIczTw0zE20zE2i3NzCXJ09lZwinMLBktbGkDkg7DJR0RxAQA) |
+# ZPL labels for Zebra printers
 
-## Why the two bin labels match
+Choose a preview to edit it in your browser, or open the .zpl file for the source. Try changing B7 to C4 on the picking label.
 
-A 50 mm label spans 400 dots at 8 dots/mm and 600 dots at 12 dots/mm. A 0.25 mm Code 128 module needs two or three dots respectively. Compare the ^PW and ^BY commands in the files.
+## Warehouse & traceability
 
-These examples are maintained by the creator of [Label Inspector](https://labelinspector.org/). Previews use its browser-based ZPL viewer.
+<table>
+<tr>
+<td width="50%" align="center">
+<strong>Picking label · ^FR</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=ZY5BDoIwFET3PUUP8BN_p7-lLEGsIRJFMRFd_Psfw4ASDG7nTeaNjpXR_iHMRrsOwkbzxUVyUY-1j4nAibzmYZsHUMA39yBEzTet-ExeyIvmpm_3J2t31rJLshZLnlsQwtSq2qE7rNQBM05MRdDc1MWiLoXS5AY5l2gxA3-L1_vzB24H8bkyvswb"><img src="previews/pick.png" width="400" alt="Picking label · ^FR"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=ZY5BDoIwFET3PUUP8BN_p7-lLEGsIRJFMRFd_Psfw4ASDG7nTeaNjpXR_iHMRrsOwkbzxUVyUY-1j4nAibzmYZsHUMA39yBEzTet-ExeyIvmpm_3J2t31rJLshZLnlsQwtSq2qE7rNQBM05MRdDc1MWiLoXS5AY5l2gxA3-L1_vzB24H8bkyvswb"><b>Edit ↗</b></a> · <a href="pick.zpl"><code>pick.zpl</code></a>
+</td>
+<td width="50%" align="center">
+<strong>GS1 DataMatrix · GTIN, lot and serial</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=Vc7BCsIwEATQe76iRwt7mN1s2uaYUiJCqYKCwcPm__9CiiAJc30zjJXk7PFWwNm-i8JZvouSqq3loIkEoDMTVctbZTBiwASAvfogjKRzZeE1wlt-nn1ehHSxhIMkkATL2wU8DtfX7WjIHH_Ek7Dlrd9tHAv6LcY4JJ1bErQnwuPwf1Q-7gs"><img src="previews/gs1.png" width="400" alt="GS1 DataMatrix · GTIN, lot and serial"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=Vc7BCsIwEATQe76iRwt7mN1s2uaYUiJCqYKCwcPm__9CiiAJc30zjJXk7PFWwNm-i8JZvouSqq3loIkEoDMTVctbZTBiwASAvfogjKRzZeE1wlt-nn1ehHSxhIMkkATL2wU8DtfX7WjIHH_Ek7Dlrd9tHAv6LcY4JJ1bErQnwuPwf1Q-7gs"><b>Edit ↗</b></a> · <a href="gs1.zpl"><code>gs1.zpl</code></a>
+</td>
+</tr>
+</table>
+
+## Same size, two resolutions
+
+<table>
+<tr>
+<td width="50%" align="center">
+<strong>Bin · 203 dpi</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=LcoxCoAwDAXQPafwABFi2qFrqgSEEgUHW4d__2O49M0P3Qj3m0UIrWkWgl9JWTNMgpNyUvhRz1hs3RT-zFAEdSjqHlyEBwcH_LBZ-kc_"><img src="previews/bin-203.png" width="400" alt="Bin · 203 dpi"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=LcoxCoAwDAXQPafwABFi2qFrqgSEEgUHW4d__2O49M0P3Qj3m0UIrWkWgl9JWTNMgpNyUvhRz1hs3RT-zFAEdSjqHlyEBwcH_LBZ-kc_"><b>Edit ↗</b></a> · <a href="bin-203.zpl"><code>bin-203.zpl</code></a>
+</td>
+<td width="50%" align="center">
+<strong>Bin · 300 dpi</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#dpmm=12&amp;zpl=i4tw5IoLCDczMOCK8_ExNjPginPzN7HQMTaLczTw0zGx0DGxiHNzcfL0U3DUNTSKcwuGKjA0MohzijSOc3L2A7F1InX8dPzi3FwcoYoiorgA"><img src="previews/bin-300.png" width="400" alt="Bin · 300 dpi"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#dpmm=12&amp;zpl=i4tw5IoLCDczMOCK8_ExNjPginPzN7HQMTaLczTw0zGx0DGxiHNzcfL0U3DUNTSKcwuGKjA0MohzijSOc3L2A7F1InX8dPzi3FwcoYoiorgA"><b>Edit ↗</b></a> · <a href="bin-300.zpl"><code>bin-300.zpl</code></a>
+</td>
+</tr>
+</table>
+
+A 50 × 30 mm label needs 400 × 240 dots at 8 dots/mm and 600 × 360 at 12 dots/mm. A 0.25 mm bar takes 2 or 3 dots respectively.
+
+## Scanning & character sets
+
+<table>
+<tr>
+<td width="50%" align="center">
+<strong>QR · Equipment ID</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=TcoxCoAwDAXQPWeJEH6DulZqplItDhaHf_9jiJtvfhxZeN5uJqwVbsI4EhTOrTeFzozSs-59ssXBuL4AM12d2ZomaAKj_MN45AU"><img src="previews/qr.png" width="400" alt="QR · Equipment ID"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=TcoxCoAwDAXQPWeJEH6DulZqplItDhaHf_9jiJtvfhxZeN5uJqwVbsI4EhTOrTeFzozSs-59ssXBuL4AM12d2ZomaAKj_MN45AU"><b>Edit ↗</b></a> · <a href="qr.zpl"><code>qr.zpl</code></a>
+</td>
+<td width="50%" align="center">
+<strong>Data Matrix · Serial number</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=XcoxCoAwEATA_t5ywrI5NG1EUoUopDBY7P-fIbbWM5rFdN0BmFpjwFTPtHpk7bN7dgKqx-gLuIXq-JygZ6ige6In_sJ87AU"><img src="previews/datamatrix.png" width="400" alt="Data Matrix · Serial number"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=XcoxCoAwEATA_t5ywrI5NG1EUoUopDBY7P-fIbbWM5rFdN0BmFpjwFTPtHpk7bN7dgKqx-gLuIXq-JygZ6ige6In_sJ87AU"><b>Edit ↗</b></a> · <a href="datamatrix.zpl"><code>datamatrix.zpl</code></a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<strong>EAN-13 · Retail label</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=LcpNCoMwEAbQfU4xBxjoOJPEuDSkKQWJBRV_Ft-2979Bobh9PByjw2f3Ig7TpF4c6qyeu4hRGpuyKWpZ1q28Z6IHkQahL-pyx5DwyhaUlfXW0HMS5NOQn42HyCc31OJFoqXOzAb7z-NyPw"><img src="previews/ean13.png" width="400" alt="EAN-13 · Retail label"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=LcpNCoMwEAbQfU4xBxjoOJPEuDSkKQWJBRV_Ft-2979Bobh9PByjw2f3Ig7TpF4c6qyeu4hRGpuyKWpZ1q28Z6IHkQahL-pyx5DwyhaUlfXW0HMS5NOQn42HyCc31OJFoqXOzAb7z-NyPw"><b>Edit ↗</b></a> · <a href="ean13.zpl"><code>ean13.zpl</code></a>
+</td>
+<td width="50%" align="center">
+<strong>UTF-8 · Cyrillic and accents</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=i4tw5Ipz9jSy4IoLCDcxMOCK8_ExMjHginPzNzLRMbSIczTw0zEx0DExiHNzuTDrwr6LLRe2KugrOCemHV4Z5xYMVWhuEOfuZGxqpGOsY4wQtTQAazc21DE2jHNzCT68OF8hILE0Jx-hxNDYBEWN7-E9eckZqXlIKswtUFQ45afnlxxeCFYQEcUFAA"><img src="previews/utf8.png" width="400" alt="UTF-8 · Cyrillic and accents"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=i4tw5Ipz9jSy4IoLCDcxMOCK8_ExMjHginPzNzLRMbSIczTw0zEx0DExiHNzuTDrwr6LLRe2KugrOCemHV4Z5xYMVWhuEOfuZGxqpGOsY4wQtTQAazc21DE2jHNzCT68OF8hILE0Jx-hxNDYBEWN7-E9eckZqXlIKswtUFQ45afnlxxeCFYQEcUFAA"><b>Edit ↗</b></a> · <a href="utf8.zpl"><code>utf8.zpl</code></a>
+</td>
+</tr>
+</table>
+
+## Text layout
+
+<table>
+<tr>
+<td width="50%" align="center">
+<strong>Line break · ^FB</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=i4tw5IoLCDcxMOCK8_ExMjHginPzNzLRMbaIczTw0zE20DE2iHNzMjY10jHRMdPxiXNzCUgsKilWyM4sUTAyiVELLskvSlXIzFNIVEgpqlQoyElMTo1zC-aKi4jiAgA"><img src="previews/wrap.png" width="400" alt="Line break · ^FB"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=i4tw5IoLCDcxMOCK8_ExMjHginPzNzLRMbaIczTw0zE20DE2iHNzMjY10jHRMdPxiXNzCUgsKilWyM4sUTAyiVELLskvSlXIzFNIVEgpqlQoyElMTo1zC-aKi4jiAgA"><b>Edit ↗</b></a> · <a href="wrap.zpl"><code>wrap.zpl</code></a>
+</td>
+<td width="50%" align="center">
+<strong>Rotation · 90°</strong><br><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=i4tw5IoLCDcxMOCK8_ExMjHginPzN7LQMTaIczTw0zE20zE2i3NzCXJ09lZwinMLBktbGkDkg7DJR0RxAQA"><img src="previews/rotate.png" width="400" alt="Rotation · 90°"></a><br>
+<a href="https://labelinspector.org/zpl-viewer/#zpl=i4tw5IoLCDcxMOCK8_ExMjHginPzN7LQMTaIczTw0zE20zE2i3NzCXJ09lZwinMLBktbGkDkg7DJR0RxAQA"><b>Edit ↗</b></a> · <a href="rotate.zpl"><code>rotate.zpl</code></a>
+</td>
+</tr>
+</table>
+
+The GS1 example separates lot A47 from serial B903 with FNC1. For UTF-8, use a printer font that contains the characters.
+
+All samples use 203 dpi except bin-300. Test on spare stock. The codes are for demonstration only.
+
+---
+
+Maintained by the creator of [Label Inspector](https://labelinspector.org/) · [Command reference](https://labelinspector.org/zpl/commands/)
